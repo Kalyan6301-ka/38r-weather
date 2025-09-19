@@ -1,0 +1,32 @@
+body{
+    background-color: black;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 800px;
+    font-size: 3rem;
+    animation: a 5s ease;
+    animation-iteration-count: infinite;
+}
+input{
+   width: 400px; 
+   height: 50px;
+}
+button{
+    background-color: red;
+    padding: 40px;
+    color: black;
+    font-size: 2rem;
+}
+button:hover{
+    background-color: lightsalmon;
+}
+@keyframes a {
+    from{
+        background-color: springgreen;
+    }
+    to{
+        background-color: purple;
+    }
+}
